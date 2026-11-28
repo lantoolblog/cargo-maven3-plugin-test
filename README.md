@@ -1,4 +1,4 @@
-# Cargo Maven3 플러그인으로 실행한 Tomcat을 종료할 수 없는 현상 - 문제 확인 (Maven 3.10.0 업그레이드 이후 발생)
+# Cargo Maven3 플러그인으로 실행한 Tomcat을 종료할 수 없는 현상 - 문제 확인 (Maven 3.10.0 업그레이드 이후 발생 -> ㅡMaven 3.10.2 버전에서 확인시 해결됨)
 
 > Spring MVC 레거시 프로젝트에서... 단순하게 바로 웹서버에 프로젝트를 띄우기 위해서,
 >
@@ -349,7 +349,15 @@ Terminate batch job (Y/N)?
 
   
 
-  
-
 * 게시일: 2026-10-28-a
 * 퍼머링크: vscode-java-and-kotlin-by-intellij-idea-extension-review
+
+
+
+
+
+---
+
+## ✨이후 확인 (Maven 3.10.2에서 동작 확인)
+
+Maven 3.10.2를 사용해서 실행했을 때, Maven 3.9.x에서 실행한 것과 동일한 동작대로 돌아갔다. 해결된 것 같다.
